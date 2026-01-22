@@ -1,0 +1,60 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #286C45;
+  --color-primary-400: #65c38c;
+  --color-strokeFont: #a098ae;
+  --color-mainProfile: 	#eeeeee;
+  --color-mainProfile-600: #565e6d;
+  --color-stroke: #f3f4f6;
+}
+
+@layer base {
+  .animate {
+    @apply transition-all duration-300;
+  }
+
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  overflow:hidden;
+}
+
+button {
+  cursor: pointer;
+}
+
+
+.container {
+  width: 100%;
+  padding-right: 16px;
+  padding-left: 16px;
+  @media (width >= 40rem /* 640px */) {
+    max-width: 40rem /* 640px */;
+  }
+  @media (width >= 48rem /* 768px */) {
+    max-width: 48rem /* 768px */;
+  }
+  @media (width >= 64rem /* 1024px */) {
+    max-width: 64rem /* 1024px */;
+  }
+  @media (width >= 80rem /* 1280px */) {
+    max-width: 80rem /* 1280px */;
+  }
+  @media (width >= 96rem /* 1536px */) {
+    max-width: 96rem /* 1536px */;
+  }
+}
+
+
+input[type="password"]::-ms-reveal,
+input[type="password"]::-ms-clear {
+  display: none;
+}
+
+input[type="password"]::-webkit-textfield-decoration-container {
+  display: none;
+}
